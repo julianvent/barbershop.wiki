@@ -1,4 +1,8 @@
-<img width="2168" height="500" alt="monkey_pencil_sketch" src="https://github.com/user-attachments/assets/19707618-fb99-445c-b823-fb2cefcc347b" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/19707618-fb99-445c-b823-fb2cefcc347b"
+       alt="monkey_pencil_sketch"
+       style="max-width: 80%; height: auto;" />
+</p>
 
 # 💈💈 Welcome to the Barbershop Wiki 💈💈
 
