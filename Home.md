@@ -4,7 +4,7 @@
        style="max-width: 80%; height: auto;" />
 </p>
 
-# 💈💈 Welcome to the Barbershop Wiki 💈💈
+# 💈Welcome to the Barbershop Wiki💈
 
 ## Introduction
 This project provides a complete management system for a barbershop.  
