@@ -1,0 +1,21 @@
+# Barbershop System
+
+### General
+- [[Home]]
+- [[Team]]
+- [[Showcase]]
+
+### Developer Guide
+- [[Installation]]
+- [[Configuration]]
+- [[Architecture]]
+
+### Modules (API)
+- [[Account Module]]
+- [[Appointment Module]]
+- [[Service Module]]
+- [[Schedule Module]]
+- [[Notification Service]]
+
+### Support
+- [[FAQ]]
