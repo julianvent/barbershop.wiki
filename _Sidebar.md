@@ -9,6 +9,7 @@
 - [[Installation]]
 - [[Configuration]]
 - [[Architecture]]
+- [[Key concepts]]
 
 ### Modules (API)
 - [[Account Module]]
