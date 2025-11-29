@@ -18,5 +18,9 @@
 - [[Schedule Module]]
 - [[Notification Service]]
 
+## Security & Testing
+- [[Security practices]]
+- [[Testing]]
+
 ### Support
 - [[FAQ]]
