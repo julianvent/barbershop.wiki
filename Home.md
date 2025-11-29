@@ -62,10 +62,3 @@ Screenshots, diagrams, and visual examples that demonstrate how the system works
 Common questions about setup, design decisions, and troubleshooting.
 
 ---
-
-## Team
-CARMONA LÓPEZ, CARLOS ALBERTO  
-FRÍAS GARCÍA, KEVIN SEBASTIÁN  
-HERNÁNDEZ MONTERO, SEBASTIÁN DE JESÚS  
-HERRERA JERÓNIMO, ADRIÁN  
-VENTURA USCANGA, JOSÉ JULIÁN
