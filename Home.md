@@ -2,6 +2,7 @@
   <img src="https://github.com/user-attachments/assets/19707618-fb99-445c-b823-fb2cefcc347b"
        alt="monkey_pencil_sketch"
        style="max-width: 80%; height: auto;" />
+<!-- Design made with Nano Banana Pro -->
 </p>
 
 # 💈Welcome to the Barbershop Wiki💈
@@ -18,7 +19,7 @@ This first version includes:
 - **Schedule Module** – establishment hours, blocked dates, availability rules  
 - **Notification Service** – email updates for creation, confirmation, reminders, and cancellations  
 
-> See the [user stories](https://uvmx-my.sharepoint.com/:w:/g/personal/zs22017046_estudiantes_uv_mx/EbfT4t2dswZKjVt2pOipop0BYEQJCHs6CdsMnQ7wsUTqtw?e=fU9r4i) for more information.
+> See the [user stories](https://uvmx-my.sharepoint.com/:w:/g/personal/zs22017046_estudiantes_uv_mx/EbfT4t2dswZKjVt2pOipop0BYEQJCHs6CdsMnQ7wsUTqtw?e=fU9r4i) for more information or lookup into our wiki's pages.
 
 ---
 
@@ -44,7 +45,6 @@ Environment variables, integrations, and all configuration values required for r
 
 ## API Reference
 Documentation for all backend modules, including endpoints, required payloads, and example responses.  
-*(This section will reuse the existing `.md` files from the repository.)*
 
 ---
 
