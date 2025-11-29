@@ -1,5 +1,3 @@
-# Architecture
-
 The project backend's API follows a layered architecture to avoids redundant abstractions and clearly separate the logic into layers (Model -> Repository -> Service -> Controller -> Routes). This design choice ensure the **separation of concerns**, for example  if the system would need to modify a complex logic such as pagination calculations, or would need a sorting sanitization upgrade then the developer will go to the repository layer to do the maintaining.
 
 This is a basic workflow, when the user creates a new service:
