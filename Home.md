@@ -56,6 +56,9 @@ High-level description of the system structure and internal components.
 ## Showcase 📸
 Screenshots, diagrams, and visual examples that demonstrate how the system works.
 
+### Wireframe design
+[High Fidelity Wireframe](https://www.figma.com/design/ViDGnpv3BzjnMoOVG7sGQm/SGBarberShop?node-id=0-1&t=4tISjv8CI3ODWYU3-1)
+
 ---
 
 ## FAQ
