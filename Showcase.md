@@ -8,7 +8,7 @@ This space is dedicated to show the system functionality.
 </p>
 
 
-## Notification send to user
+## Notification sent to user
 <p align="center">
   <img src="https://github.com/user-attachments/assets/d8a0ccee-a19d-4fd8-ba6e-f722f2ddc837"
        alt="barbershop_login_page"
