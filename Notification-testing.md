@@ -6,6 +6,17 @@ This page documents the automated tests for the **email notification module**, w
 
 The tests validate the behavior of the email integration layer by mocking Nodemailer and injecting a fake transporter via `setEmailTransport()`. This ensures the workflow is fully testable without interacting with real SMTP servers.
 
+## Table of Contents
+
+- [Email Notification Workflow Tests](#email-notification-workflow-tests)
+  - [Nodemailer Mock Setup](#nodemailer-mock-setup)
+  - [Email & Test Lifecycle](#email--test-lifecycle)
+  - [Covered Scenarios](#covered-scenarios)
+    - [1. Send a basic email](#1-send-a-basic-email)
+    - [2. Support for HTML email templates](#2-support-for-html-email-templates)
+    - [3. Log a preview URL in development mode](#3-log-a-preview-url-in-development-mode)
+
+
 ---
 ## Nodemailer Mock Setup
 
