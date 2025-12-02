@@ -107,3 +107,5 @@ return {
   The server is always closed in the `finally` block, so every test is isolated and ports are not kept open.
 
 ---
+Worlkflows
+[Scheduling](https://github.com/julianvent/barbershop/wiki/Schedule-testing)
