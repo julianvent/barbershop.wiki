@@ -21,6 +21,7 @@
 ## Security & Testing
 - [[Security practices]]
 - [[Testing]]
+  - [[Schedule testing]]
 
 ### Support
 - [[FAQ]]
