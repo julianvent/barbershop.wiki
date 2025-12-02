@@ -22,6 +22,7 @@
 - [[Security practices]]
 - [[Testing]]
   - [[Schedule testing]]
+  - [[Notification testing]]
 
 ### Support
 - [[FAQ]]
