@@ -1,5 +1,11 @@
 # Schedule Workflow Tests
 
+File: `backend/tests/schedule/schedule.test.js`
+
+This page documents the core testing workflow for the **Schedule module**, explaining the key mechanisms that make the tests run: repository mocking, Express router mounting, validation logic, and how `requestApp()` simulates a real HTTP request.
+
+These tests run through the **full route → controller → service → validator workflow**, while the repository is mocked to avoid hitting the database.
+
 ## Table of Contents
 
 1. [Introduction and Workflow](#schedule-workflow-tests)
@@ -11,12 +17,6 @@
     - [2. Create schedule (`POST /schedules`)](#2-create-schedule-post-schedules)
     - [3. Reject invalid schedule (Validation)](#3-reject-invalid-schedule-invalid-day_of_week)
     - [4. Update schedule (`PUT /schedules/:day_of_week`)](#4-update-schedule-put-schedulesday_of_week)
-
-File: `backend/tests/schedule/schedule.test.js`
-
-This page documents the core testing workflow for the **Schedule module**, explaining the key mechanisms that make the tests run: repository mocking, Express router mounting, validation logic, and how `requestApp()` simulates a real HTTP request.
-
-These tests run through the **full route → controller → service → validator workflow**, while the repository is mocked to avoid hitting the database.
 
 ---
 
