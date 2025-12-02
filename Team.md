@@ -9,7 +9,7 @@
 
 
 
-CARMONA LÓPEZ, CARLOS ALBERTO  - S22017034
+CARMONA LÓPEZ, CARLOS ALBERTO  - [S22017034](https://github.com/Calz0nFuerte)
 
 FRiAS GARCÍA, KEVIN SEBASTIÁN  - [S22017021](https://github.com/Sinhularity)
 
