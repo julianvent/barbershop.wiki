@@ -10,6 +10,7 @@
 - [[Configuration]]
 - [[Architecture]]
 - [[Key concepts]]
+- [[Accessibility]]
 
 ### Modules (API)
 - [[Account Module]]
