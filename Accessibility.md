@@ -1,7 +1,7 @@
 # Accessibility Guidelines
 With the purpose of offering a great UX experience we followed and implemented some of the WCAG Guidelines in this software product, the following shows the specific guidelines. To corroborate some of the guidelines we used the following tools:
 * [The chrome extension Web Accessibility Evaluation Tools (WAVE) ](https://wave.webaim.org/extension/)
-* [the WCAG Contrast Checker Extension](https://chromewebstore.google.com/detail/wcag-contrast-checker/moeekkcjabmojhnfljngmohaaigchpbf)
+* [The WCAG Contrast Checker Extension](https://chromewebstore.google.com/detail/wcag-contrast-checker/moeekkcjabmojhnfljngmohaaigchpbf)
  
 ## 1.1 Text Alternatives (A)
 Provide text alternatives for any non-text content so that it can be changed into other forms people need, such as large print, braille, speech, symbols or simpler language.
