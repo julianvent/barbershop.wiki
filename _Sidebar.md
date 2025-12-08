@@ -6,8 +6,6 @@
 - [[Showcase]]
 
 ### Developer Guide
-- [[Installation]]
-- [[Configuration]]
 - [[Architecture]]
 - [[Key concepts]]
 - [[Accessibility]]
